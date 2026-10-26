@@ -1,0 +1,3 @@
+# Exact SDK release validated historically in Cloud Shell; re-run local tests for each import.
+# Local tests use loopback traffic and in-memory spans, never an Azure exporter.
+microsoft-opentelemetry==1.4.0
